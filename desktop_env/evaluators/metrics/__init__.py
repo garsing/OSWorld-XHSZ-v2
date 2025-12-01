@@ -143,7 +143,8 @@ from .slides import (
     check_frame_resize_slide_background_and_bold,
     check_auto_saving_time_with_method,
     check_table_in_first_slide_with_method,
-    check_font_size_color_background_table_with_method
+    check_font_size_color_background_table_with_method,
+    check_audio_extraction_and_slide_background_with_method
 )
 from .table import (
     compare_table,
