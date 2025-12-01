@@ -126,6 +126,7 @@ from .slides import (
     check_page_number_colors,
     check_ppt_multi_operation_with_method,
     check_textbox_alignment_with_method,
+    check_impress_background_and_fonts_with_method,
     check_auto_saving_time,
     check_slide_background_and_textbox,
     check_slide_background_bold_and_image_bottom,
