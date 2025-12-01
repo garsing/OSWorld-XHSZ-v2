@@ -125,6 +125,8 @@ from .slides import (
     check_transition,
     check_page_number_colors,
     check_auto_saving_time,
+    check_ppt_multi_operation_with_method,
+    check_auto_saving_time,
     check_slide_background_and_textbox,
     check_slide_background_bold_and_image_bottom,
     check_frame_resize_slide_background_and_bold,
