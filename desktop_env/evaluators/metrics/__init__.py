@@ -123,7 +123,9 @@ from .slides import (
     check_auto_saving_time,
     check_slide_background_and_textbox,
     check_slide_background_bold_and_image_bottom,
-    check_frame_resize_slide_background_and_bold
+    check_frame_resize_slide_background_and_bold,
+    check_auto_saving_time_with_method,
+    check_table_in_first_slide_with_method
 )
 from .table import (
     compare_table,
