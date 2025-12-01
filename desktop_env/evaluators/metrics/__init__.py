@@ -60,6 +60,7 @@ from .docs import (
     compare_references,
     check_speaker_notes_docx_cmr10_20pt_numbered_with_method,
     compare_unique_train_records,
+    check_docx_table_with_cmr10_20pt_font_with_method,
     check_first_paragraph_line_spacing_with_method,
     check_first_paragraph_font_color_with_method,
     check_text_file_content_with_method
